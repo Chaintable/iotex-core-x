@@ -52,12 +52,6 @@ github.com/BurntSushi/toml v0.3.1/go.mod h1:xHWCNGjB5oqiDr8zfno3MHue2Ht5sIBksp03
 github.com/BurntSushi/xgb v0.0.0-20160522181843-27f122750802/go.mod h1:IVnqGOEym/WlBOVXweHU+Q+/VP0lqqI8lqeDx9IjBqo=
 github.com/Chaintable/go-ethereum-iotex v0.0.0-20260210121649-5e2059cfbb3a h1:/3ntEELhJ1dmYs3rMzx8SsW/7fYNPyj5tmsevW/PmDI=
 github.com/Chaintable/go-ethereum-iotex v0.0.0-20260210121649-5e2059cfbb3a/go.mod h1:G6hio43rLWAF8Ao6tOUJsKKcsW0IBpCNbmNuaO5B5ro=
-github.com/Chaintable/pipeline v0.0.64-0.20260302065725-712e3daf8476 h1:iSiuduhSGjqNkCVSPwgHyfoGaANbKl6SI6Zg1En2KmE=
-github.com/Chaintable/pipeline v0.0.64-0.20260302065725-712e3daf8476/go.mod h1:67YNTCmGPaCopOkZZvqLLAZERYdjtmpbwa7PSp7liIY=
-github.com/Chaintable/pipeline v0.0.64-0.20260413142006-97f0506d87c2 h1:vVZpMDPIRu67d5zKO7sZgKcJanyBoo/gHdGtPcIuERk=
-github.com/Chaintable/pipeline v0.0.64-0.20260413142006-97f0506d87c2/go.mod h1:67YNTCmGPaCopOkZZvqLLAZERYdjtmpbwa7PSp7liIY=
-github.com/Chaintable/pipeline v0.0.64-0.20260413162337-9fb92e7be04e h1:sSZ0rwNd0uvaAMd5cI2gvRk1/8dZBwTNfpvzXLnfgDk=
-github.com/Chaintable/pipeline v0.0.64-0.20260413162337-9fb92e7be04e/go.mod h1:67YNTCmGPaCopOkZZvqLLAZERYdjtmpbwa7PSp7liIY=
 github.com/Chaintable/pipeline v0.0.64-0.20260519153328-3a4dfd6284bc h1:9AEbQYNDRejpbHY+ZCvLA6pQ6QJ2s2gzaZMHcvYRsbc=
 github.com/Chaintable/pipeline v0.0.64-0.20260519153328-3a4dfd6284bc/go.mod h1:67YNTCmGPaCopOkZZvqLLAZERYdjtmpbwa7PSp7liIY=
 github.com/CloudyKit/fastprinter v0.0.0-20170127035650-74b38d55f37a/go.mod h1:EFZQ978U7x8IRnstaskI3IysnWY5Ao3QgZUKOXlsAdw=
@@ -164,8 +158,8 @@ github.com/armon/go-radix v0.0.0-20180808171621-7fddfc383310/go.mod h1:ufUuZ+zHj
 github.com/aws/aws-sdk-go v1.25.37/go.mod h1:KmX6BPdI08NWTb3/sm4ZGu5ShLoqVDhKgpiN924inxo=
 github.com/aws/aws-sdk-go-v2 v1.32.5 h1:U8vdWJuY7ruAkzaOdD7guwJjD06YSKmnKCJs7s3IkIo=
 github.com/aws/aws-sdk-go-v2 v1.32.5/go.mod h1:P5WJBrYqqbWVaOxgH0X/FYYD47/nooaPOZPlQdmiN2U=
-github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.6.6 h1:pT3hpW0cOHRJx8Y0DfJUEQuqPild8jRGmSFmBgvydr0=
-github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.6.6/go.mod h1:j/I2++U0xX+cr44QjHay4Cvxj6FUbnxrgmqN3H1jTZA=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.8 h1:eBMB84YGghSocM7PsjmmPffTa+1FBUeNvGvFou6V/4o=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.8/go.mod h1:lyw7GFp3qENLh7kwzf7iMzAxDn+NzjXEAGjKS2UOKqI=
 github.com/aws/aws-sdk-go-v2/config v1.28.5 h1:Za41twdCXbuyyWv9LndXxZZv3QhTG1DinqlFsSuvtI0=
 github.com/aws/aws-sdk-go-v2/config v1.28.5/go.mod h1:4VsPbHP8JdcdUDmbTVgNL/8w9SqOkM5jyY8ljIxLO3o=
 github.com/aws/aws-sdk-go-v2/credentials v1.17.46 h1:AU7RcriIo2lXjUfHFnFKYsLCwgbz1E7Mm95ieIRDNUg=
@@ -196,8 +190,8 @@ github.com/aws/aws-sdk-go-v2/service/ssooidc v1.28.5 h1:K0OQAsDywb0ltlFrZm0JHPY3
 github.com/aws/aws-sdk-go-v2/service/ssooidc v1.28.5/go.mod h1:ORITg+fyuMoeiQFiVGoqB3OydVTLkClw/ljbblMq6Cc=
 github.com/aws/aws-sdk-go-v2/service/sts v1.33.1 h1:6SZUVRQNvExYlMLbHdlKB48x0fLbc2iVROyaNEwBHbU=
 github.com/aws/aws-sdk-go-v2/service/sts v1.33.1/go.mod h1:GqWyYCwLXnlUB1lOAXQyNSPqPLQJvmo8J0DWBzp9mtg=
-github.com/aws/smithy-go v1.22.1 h1:/HPHZQ0g7f4eUeK6HKglFz8uwVfZKgoI25rb/J+dnro=
-github.com/aws/smithy-go v1.22.1/go.mod h1:irrKGvNn1InZwb2d7fkIRNucdfwR8R+Ts3wxYa/cJHg=
+github.com/aws/smithy-go v1.24.2 h1:FzA3bu/nt/vDvmnkg+R8Xl46gmzEDam6mZ1hzmwXFng=
+github.com/aws/smithy-go v1.24.2/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
 github.com/aymerick/raymond v2.0.3-0.20180322193309-b565731e1464+incompatible/go.mod h1:osfaiScAUVup+UC9Nfq76eWqDhXlp+4UYaA8uhTBO6g=
 github.com/bahlo/generic-list-go v0.2.0 h1:5sz/EEAK+ls5wF+NeqDpk5+iNdMDXrh3z3nPnH1Wvgk=
 github.com/bahlo/generic-list-go v0.2.0/go.mod h1:2KvAjgMlE5NNynlg/5iLrrCCZ2+5xWbdbCW3pNTGyYg=
